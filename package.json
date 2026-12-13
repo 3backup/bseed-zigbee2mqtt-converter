@@ -1,0 +1,18 @@
+{
+  "name": "bseed-zigbee2mqtt-converter",
+  "version": "0.1.0-rc.1",
+  "private": true,
+  "scripts": {
+    "test": "node --test bseed.test.js"
+  },
+  "devDependencies": {
+    "zigbee-herdsman": "11.2.0",
+    "zigbee-herdsman-converters": "26.125.0"
+  },
+  "license": "MIT",
+  "description": "Experimental external converter for one BSEED TS0601 curtain controller",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3backup/bseed-zigbee2mqtt-converter.git"
+  }
+}
